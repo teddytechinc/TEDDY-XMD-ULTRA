@@ -1,13 +1,33 @@
 {
-  "name": "TEDDY-XMD",
-  "description": "TEDDY-XMD public backend launcher",
-  "scripts": {
-    "postdeploy": "echo TEDDY-XMD launcher deployed"
+  "name": "Teddy X Ultra",
+  "description": "Teddy X Ultra - WhatsApp MD Multi-Device Bot powered by Baileys",
+  "repository": "",
+  "logo": "",
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "bot",
+    "node",
+    "md",
+    "teddy-ultra"
+  ],
+  "stack": "heroku-24",
+  "buildpacks": [
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-nodejs.git"
+    }
+  ],
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
   },
   "env": {
     "SESSION_ID": {
-      "description": "Existing WhatsApp session ID",
-      "required": false
+      "description": "TEDDY-XMD~<handle>  use session like this.",
+      "required": true,
+      "value": ""
     }
   }
 }
