@@ -1,0 +1,13 @@
+{
+  "name": "TEDDY-XMD",
+  "description": "TEDDY-XMD public backend launcher",
+  "scripts": {
+    "postdeploy": "echo TEDDY-XMD launcher deployed"
+  },
+  "env": {
+    "SESSION_ID": {
+      "description": "Existing WhatsApp session ID",
+      "required": false
+    }
+  }
+}
